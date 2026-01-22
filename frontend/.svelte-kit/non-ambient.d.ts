@@ -1,0 +1,51 @@
+
+// this file is generated — do not edit it
+
+
+declare module "svelte/elements" {
+	export interface HTMLAttributes<T> {
+		'data-sveltekit-keepfocus'?: true | '' | 'off' | undefined | null;
+		'data-sveltekit-noscroll'?: true | '' | 'off' | undefined | null;
+		'data-sveltekit-preload-code'?:
+			| true
+			| ''
+			| 'eager'
+			| 'viewport'
+			| 'hover'
+			| 'tap'
+			| 'off'
+			| undefined
+			| null;
+		'data-sveltekit-preload-data'?: true | '' | 'hover' | 'tap' | 'off' | undefined | null;
+		'data-sveltekit-reload'?: true | '' | 'off' | undefined | null;
+		'data-sveltekit-replacestate'?: true | '' | 'off' | undefined | null;
+	}
+}
+
+export {};
+
+
+declare module "$app/types" {
+	export interface AppTypes {
+		RouteId(): "/" | "/communications" | "/companies" | "/companies/new" | "/documents" | "/jobrequests" | "/jobrequests/new" | "/login" | "/persons" | "/persons/new" | "/users";
+		RouteParams(): {
+			
+		};
+		LayoutParams(): {
+			"/": Record<string, never>;
+			"/communications": Record<string, never>;
+			"/companies": Record<string, never>;
+			"/companies/new": Record<string, never>;
+			"/documents": Record<string, never>;
+			"/jobrequests": Record<string, never>;
+			"/jobrequests/new": Record<string, never>;
+			"/login": Record<string, never>;
+			"/persons": Record<string, never>;
+			"/persons/new": Record<string, never>;
+			"/users": Record<string, never>
+		};
+		Pathname(): "/" | "/communications" | "/communications/" | "/companies" | "/companies/" | "/companies/new" | "/companies/new/" | "/documents" | "/documents/" | "/jobrequests" | "/jobrequests/" | "/jobrequests/new" | "/jobrequests/new/" | "/login" | "/login/" | "/persons" | "/persons/" | "/persons/new" | "/persons/new/" | "/users" | "/users/";
+		ResolvedPathname(): `${"" | `/${string}`}${ReturnType<AppTypes['Pathname']>}`;
+		Asset(): string & {};
+	}
+}
